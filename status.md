@@ -69,4 +69,3 @@ To access the email, either use the EduVPN, or use the [webmail client](https://
 ## Contact {icon=mail color=red}
 
 If you're experiencing issues not reflected here, please contact our support team at [cbc@gewis.nl](mailto:cbc@gewis.nl).
-
