@@ -1,9 +1,9 @@
-status: outage
-title: Most websites unreachable
-date: 2026-12-03T21:29:00Z
+status: operational
+title: No known issues
+date: 2026-12-09T11:08:00Z
 
-## Most websites not reachable due to TLS/SSL certificate error
-We are aware most websites are not reachable due to a certificate error. We hope this is resolved somewhere Friday morning. But we will update if this is not the case.
+<!-- ## Most websites not reachable due to TLS/SSL certificate error
+We are aware most websites are not reachable due to a certificate error. We hope this is resolved somewhere Friday morning. But we will update if this is not the case. -->
 
 <!-- ## Websites no longer accessible outside of campus/EduVPN.
 The university has decided that websites hosted on campus are no longer accesible outside of campus, due to a [php2shell vulnerability](https://cert.europa.eu/publications/security-advisories/2026-018/).This means that all websites from GEWIS are no longer available outside the campus. Please come to campus or use the EduVPN. 
