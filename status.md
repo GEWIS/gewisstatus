@@ -1,9 +1,6 @@
-status: degraded
-title: vdesktop unavailable
-date: 2026-12-09T11:10:00Z
-
-## vdesktop.gewis.nl unreachable due to a security vulnerability {icon=warning color=amber}
-We have turned off vdesktop.gewis.nl because of a security vulnerability. It will stay offline until we have resolved this issue.
+status: operational
+title: All services operational
+date: 2026-12-10T10:49:03Z
 
 <!-- ## Most websites not reachable due to TLS/SSL certificate error
 We are aware most websites are not reachable due to a certificate error. We hope this is resolved somewhere Friday morning. But we will update if this is not the case. -->
