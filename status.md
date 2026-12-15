@@ -1,6 +1,6 @@
 status: operational
 title: All services operational
-date: 2026-12-10T10:49:03Z
+date: 2026-12-15T15:07:05Z
 
 <!-- ## Most websites not reachable due to TLS/SSL certificate error
 We are aware most websites are not reachable due to a certificate error. We hope this is resolved somewhere Friday morning. But we will update if this is not the case. -->
@@ -17,14 +17,14 @@ We have patched all of our systems, we have notified the university. We hope the
 - **Expected impact**: Due to a [security vulnerability](https://cert.europa.eu/publications/security-advisories/2026-018/), we might take some services offline to remediate this. This impacts gewis.nl, the webmail, the wiki, the support system, and the simple webhosting. -->
 
 
-## Upcoming changes {icon=calendar color=blue}
-
-### Docking stations in the board room (7–11 December)
-In the week of **7–11 December**, PCs 1–6 in the board room will be replaced with docking stations. This means you can work on your own laptop, with your own tools and settings. All GEWIS data you might need is available through [GEWIS Cloud](https://cloud.gewis.nl) instead of the Windows shares.
-
-- **What you need to do:** install the drivers your laptop needs for the docking stations. You can do this now; instructions can be found on the wiki: [Docking stations](https://wiki.gewis.nl/books/digital/page/docking-stations).
-
+<!-- ## Upcoming changes {icon=calendar color=blue}
+-->
 ## Recent changes {icon=clock color=green}
+
+### Docking stations in the board room
+PCs 1–6 in the board room have been replaced with docking stations. This means you can work on your own laptop, with your own tools and settings. All GEWIS data you might need is available through [GEWIS Cloud](https://cloud.gewis.nl) instead of the Windows shares.
+
+- **What you need to do:** install the drivers your laptop needs for the docking stations. Instructions can be found on the wiki: [Docking stations](https://wiki.gewis.nl/books/digital/page/docking-stations).
 
 ### File server migration
 All committee data has moved to a new file server. The "Shares (S:)" drive on the GEWIS PCs no longer works; your committee files are now available via Nextcloud at [cloud.gewis.nl](https://cloud.gewis.nl). FAQs and explanations can be found on the [wiki](https://wiki.gewis.nl/) under *GEWIS Cloud (Nextcloud)*.
