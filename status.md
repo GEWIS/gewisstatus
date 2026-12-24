@@ -21,6 +21,9 @@ We have patched all of our systems, we have notified the university. We hope the
 -->
 ## Recent changes {icon=clock color=green}
 
+### PDF tools at pdf.gewis.nl
+We have replaced Stirling PDF with BentoPDF at [pdf.gewis.nl](https://pdf.gewis.nl). You can still merge, split, rearrange and edit PDFs at the same address, using your GEWIS account. PDFs are processed locally in your browser and are not uploaded to GEWIS servers. If you miss a tool or run into issues, please contact the [CBC](mailto:cbc@gewis.nl).
+
 ### Docking stations in the board room
 PCs 1–6 in the board room have been replaced with docking stations. This means you can work on your own laptop, with your own tools and settings. All GEWIS data you might need is available through [GEWIS Cloud](https://cloud.gewis.nl) instead of the Windows shares.
 
